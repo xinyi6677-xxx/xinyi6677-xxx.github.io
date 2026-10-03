@@ -58,12 +58,7 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .education-note p { margin: 0; font-size: 0.95rem; line-height: 1.5; }
 .education-note strong { color: var(--ink); font-weight: 750; }
 
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.card { min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; padding: 30px; border: 1px solid var(--line); border-radius: 18px; background: rgba(248, 251, 250, 0.5); box-shadow: 0 16px 40px rgba(39, 73, 86, 0.04); transition: transform 0.3s ease, background 0.3s ease; }
-.card:hover { transform: translateY(-6px); background: rgba(248, 251, 250, 0.82); }
-.card-number, .project-number { color: #9a681c; font-size: 0.84rem; font-weight: 750; }
-.card h3 { max-width: 280px; margin-bottom: 14px; font-size: 1.6rem; line-height: 1.25; }
-.card div p { color: var(--muted-ink); font-size: 1.02rem; }
+.project-number { color: #9a681c; font-size: 0.84rem; font-weight: 750; }
 
 .project-list { border-top: 1px solid var(--line); }
 .project { display: grid; grid-template-columns: 0.3fr 1.7fr auto; gap: 28px; align-items: start; padding: 42px 0; border-bottom: 1px solid var(--line); transition: padding 0.3s ease, background 0.3s ease; }
@@ -117,8 +112,6 @@ footer { width: var(--page); margin: 0 auto; padding: 32px 0; display: flex; jus
   .section-heading .section-number { margin-bottom: 22px; }
   .about-content { grid-template-columns: 1fr; }
   .about-image { width: min(92%, 560px); }
-  .cards { grid-template-columns: 1fr; }
-  .card { min-height: 255px; }
   .project { grid-template-columns: 36px 1fr; gap: 14px; }
   .project-status { display: none; }
   .background-grid { grid-template-columns: 1fr; }
