@@ -27,9 +27,10 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .menu-button { display: none; }
 
 .hero { position: relative; min-height: 100svh; display: flex; align-items: center; width: var(--page); margin: 0 auto; padding: 130px 0 90px; }
-.eyebrow, .section-number, .project-type { color: #9a681c; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+.eyebrow { color: #9a681c; font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(1.3rem, 2.2vw, 2rem); font-style: italic; font-weight: 600; letter-spacing: 0.04em; }
+.section-number, .project-type { color: #9a681c; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
 .hero h1 { margin-top: 14px; font-size: clamp(4.6rem, 12vw, 10.5rem); font-weight: 650; line-height: 0.88; letter-spacing: -0.075em; }
-.hero-line { margin-top: 34px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.9rem, 4vw, 4.1rem); font-weight: 400; line-height: 1.1; letter-spacing: -0.035em; }
+.hero-line { margin-top: 34px; font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(2rem, 4.2vw, 4.25rem); font-style: italic; font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; }
 .intro { margin-top: 22px; color: var(--muted-ink); font-size: clamp(1.05rem, 1.4vw, 1.22rem); font-weight: 600; }
 .intro span { color: var(--yellow); padding: 0 0.35em; }
 .hero-buttons { display: flex; gap: 12px; margin-top: 38px; }
@@ -43,10 +44,15 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 
 .section { width: var(--page); min-height: 72vh; margin: 0 auto; padding: clamp(100px, 13vw, 180px) 0; border-top: 1px solid var(--line); }
 .section-heading { display: grid; grid-template-columns: 1fr 2fr; align-items: start; margin-bottom: 70px; }
-.section h2 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(3rem, 6.5vw, 6.5rem); font-weight: 400; line-height: 0.98; letter-spacing: -0.055em; }
-.about-copy { width: min(720px, 100%); margin-left: auto; }
+.section h2 { font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(3rem, 6.5vw, 6.5rem); font-weight: 400; line-height: 0.98; letter-spacing: -0.055em; }
+.about-content { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr); gap: clamp(42px, 7vw, 100px); align-items: center; }
+.about-image { position: relative; margin: 0; }
+.about-image::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; z-index: -1; border: 1px solid rgba(154, 104, 28, 0.5); border-radius: 48% 52% 46% 54% / 55% 43% 57% 45%; }
+.about-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 48% 52% 46% 54% / 55% 43% 57% 45%; filter: saturate(0.72) contrast(0.94); }
+.about-image figcaption { margin-top: 16px; color: var(--muted-ink); font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: 0.98rem; font-style: italic; }
+.about-copy { width: 100%; }
 .about-copy p { margin-bottom: 24px; color: var(--muted-ink); font-size: 1.1rem; }
-.about-copy .lead { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.55rem, 2.5vw, 2.25rem); line-height: 1.4; opacity: 1; }
+.about-copy .lead { font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(1.55rem, 2.5vw, 2.25rem); line-height: 1.4; opacity: 1; }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .card { min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; padding: 30px; border: 1px solid var(--line); border-radius: 18px; background: rgba(248, 251, 250, 0.5); box-shadow: 0 16px 40px rgba(39, 73, 86, 0.04); transition: transform 0.3s ease, background 0.3s ease; }
@@ -93,6 +99,8 @@ footer { width: var(--page); margin: 0 auto; padding: 32px 0; display: flex; jus
   .section { min-height: auto; }
   .section-heading { display: block; margin-bottom: 50px; }
   .section-heading .section-number { margin-bottom: 22px; }
+  .about-content { grid-template-columns: 1fr; }
+  .about-image { width: min(92%, 560px); }
   .cards { grid-template-columns: 1fr; }
   .card { min-height: 255px; }
   .project { grid-template-columns: 36px 1fr; gap: 14px; }
