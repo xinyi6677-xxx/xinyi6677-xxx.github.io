@@ -53,6 +53,10 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .about-copy { width: 100%; }
 .about-copy p { margin-bottom: 24px; color: var(--muted-ink); font-size: 1.1rem; }
 .about-copy .lead { font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(1.55rem, 2.5vw, 2.25rem); line-height: 1.4; opacity: 1; }
+.education-note { display: grid; grid-template-columns: auto 1fr; gap: 18px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+.education-note span { align-self: start; padding: 5px 10px; border-radius: 999px; background: rgba(217, 155, 53, 0.16); color: #815714; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.education-note p { margin: 0; font-size: 0.95rem; line-height: 1.5; }
+.education-note strong { color: var(--ink); font-weight: 750; }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .card { min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; padding: 30px; border: 1px solid var(--line); border-radius: 18px; background: rgba(248, 251, 250, 0.5); box-shadow: 0 16px 40px rgba(39, 73, 86, 0.04); transition: transform 0.3s ease, background 0.3s ease; }
@@ -67,6 +71,18 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .project-copy h3 { margin: 6px 0 12px; font-size: clamp(1.6rem, 3vw, 2.55rem); line-height: 1.15; }
 .project-copy > p:last-child { max-width: 640px; color: var(--muted-ink); font-size: 1.02rem; }
 .project-status { padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; background: rgba(248, 251, 250, 0.4); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+
+.background-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr); gap: clamp(50px, 9vw, 130px); }
+.timeline { border-top: 1px solid var(--line); }
+.timeline-item { position: relative; padding: 34px 0 34px 34px; border-bottom: 1px solid var(--line); }
+.timeline-item::before { content: ""; position: absolute; left: 0; top: 42px; width: 9px; height: 9px; border: 2px solid var(--yellow); border-radius: 50%; background: var(--blue); }
+.timeline-date, .note-label { margin-bottom: 8px; color: #815714; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+.timeline-item h3 { max-width: 680px; margin-bottom: 6px; font-family: Palatino, "Palatino Linotype", Georgia, serif; font-size: clamp(1.35rem, 2.2vw, 2rem); line-height: 1.25; }
+.timeline-item > p:last-child { color: var(--muted-ink); font-size: 0.98rem; }
+.profile-notes { align-self: start; padding: 8px 28px; border: 1px solid var(--line); border-radius: 32px 8px 32px 8px; background: rgba(248, 251, 250, 0.48); }
+.profile-notes > div { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.profile-notes > div:last-child { border-bottom: 0; }
+.profile-notes > div > p:last-child { color: var(--muted-ink); font-size: 0.94rem; }
 
 .contact { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 12vw; align-items: end; }
 .contact h2 { margin: 18px 0 28px; }
@@ -105,6 +121,8 @@ footer { width: var(--page); margin: 0 auto; padding: 32px 0; display: flex; jus
   .card { min-height: 255px; }
   .project { grid-template-columns: 36px 1fr; gap: 14px; }
   .project-status { display: none; }
+  .background-grid { grid-template-columns: 1fr; }
+  .profile-notes { width: min(100%, 560px); }
   .contact { display: block; }
   .contact-links { margin-top: 60px; }
   footer { flex-direction: column; gap: 5px; }
