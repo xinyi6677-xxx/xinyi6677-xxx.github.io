@@ -3,214 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Xinyi Xu</title>
-
+  <meta name="description" content="Xinyi Xu — marine ecology, conservation and ecological data.">
+  <title>Xinyi Xu | Marine Ecology</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <!-- Navigation -->
   <header class="navbar">
-    <a href="#home" class="logo">Xinyi.</a>
-
-    <nav>
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+    <a href="#home" class="logo" aria-label="Back to home">Xinyi<span>.</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span class="sr-only">Open menu</span>
+    </button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
   </header>
 
-
-  <!-- Home -->
   <main>
-
     <section id="home" class="hero">
-
-      <p class="small-title">HELLO, I'M</p>
-
-      <h1>
-        Xinyi Xu<span>.</span>
-      </h1>
-
-      <h2>
-        Exploring the ocean,
-        <br>
-        one question at a time.
-      </h2>
-
-      <p class="intro">
-        Marine ecology · Conservation · Data
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#about" class="button primary-button">
-          About me
-        </a>
-
-        <a href="#projects" class="button secondary-button">
-          Explore my work
-        </a>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Xinyi Xu<span>.</span></h1>
+        <p class="hero-line">Curious about life below the surface.</p>
+        <p class="intro">Marine ecology <span>·</span> Conservation <span>·</span> Data</p>
+        <div class="hero-buttons">
+          <a href="#about" class="button primary-button">About me</a>
+          <a href="#projects" class="button secondary-button">Explore my work</a>
+        </div>
       </div>
-
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span>Scroll</span><span class="scroll-line"></span></a>
     </section>
 
-
-    <!-- About -->
     <section id="about" class="section">
-
-      <p class="section-number">01</p>
-
-      <h2>About me</h2>
-
-      <p>
-        I'm Xinyi, currently exploring marine ecology,
-        biodiversity and conservation.
-      </p>
-
-      <p>
-        I enjoy understanding how marine ecosystems work,
-        learning ecological data analysis, and discovering
-        questions worth investigating.
-      </p>
-
+      <div class="section-heading reveal">
+        <p class="section-number">01 / About</p>
+        <h2>Learning from<br>the living ocean.</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p class="lead">I’m Xinyi, currently studying marine ecology with a growing interest in biodiversity, conservation and ecological data.</p>
+        <p>I enjoy asking how marine communities are structured, what helps them persist, and how thoughtful analysis can turn observations into useful evidence. I’m building my skills in R, statistics and data visualisation while exploring questions for future research and dissertation work.</p>
+      </div>
     </section>
 
-
-    <!-- Research -->
     <section id="research" class="section">
-
-      <p class="section-number">02</p>
-
-      <h2>Research</h2>
-
+      <div class="section-heading reveal">
+        <p class="section-number">02 / Research</p>
+        <h2>Questions I’m<br>drawn to.</h2>
+      </div>
       <div class="cards">
-
-        <div class="card">
-          <p class="card-icon">≈</p>
-
-          <h3>Marine Ecology</h3>
-
-          <p>
-            Communities, biodiversity and ecological processes
-            in marine environments.
-          </p>
-        </div>
-
-
-        <div class="card">
-          <p class="card-icon">◎</p>
-
-          <h3>Conservation</h3>
-
-          <p>
-            Understanding ecological systems to support
-            marine conservation.
-          </p>
-        </div>
-
-
-        <div class="card">
-          <p class="card-icon">⌁</p>
-
-          <h3>Ecological Data</h3>
-
-          <p>
-            Using R, visualization and statistics to explore
-            ecological patterns.
-          </p>
-        </div>
-
+        <article class="card reveal"><p class="card-number">01</p><div><h3>Marine ecology</h3><p>How species, communities and environmental processes interact across marine ecosystems.</p></div></article>
+        <article class="card reveal"><p class="card-number">02</p><div><h3>Biodiversity & conservation</h3><p>Understanding ecological change and using evidence to support resilient marine environments.</p></div></article>
+        <article class="card reveal"><p class="card-number">03</p><div><h3>Ecological data</h3><p>Using R, statistics and visualisation to reveal patterns and develop dissertation questions.</p></div></article>
       </div>
-
     </section>
 
-
-    <!-- Projects -->
     <section id="projects" class="section">
-
-      <p class="section-number">03</p>
-
-      <h2>Projects</h2>
-
-      <div class="project">
-
-        <p class="project-type">
-          DATA ANALYSIS
-        </p>
-
-        <h3>ARMS Biodiversity Analysis</h3>
-
-        <p>
-          Exploring species composition, abundance patterns
-          and community structure using Autonomous Reef
-          Monitoring Structures data.
-        </p>
-
-        <a href="#">
-          View project →
-        </a>
-
+      <div class="section-heading reveal">
+        <p class="section-number">03 / Projects</p>
+        <h2>Work in<br>progress.</h2>
       </div>
-
-
-      <div class="project">
-
-        <p class="project-type">
-          LEARNING
-        </p>
-
-        <h3>Marine Ecology Notes</h3>
-
-        <p>
-          A growing collection of course notes, papers,
-          questions and ideas from my studies.
-        </p>
-
-        <a href="#">
-          Explore notes →
-        </a>
-
+      <div class="project-list">
+        <article class="project reveal"><p class="project-number">01</p><div class="project-copy"><p class="project-type">Data analysis</p><h3>ARMS Biodiversity Analysis</h3><p>Exploring species composition, abundance patterns and community structure using Autonomous Reef Monitoring Structures data.</p></div><span class="project-status">In progress</span></article>
+        <article class="project reveal"><p class="project-number">02</p><div class="project-copy"><p class="project-type">Learning archive</p><h3>Marine Ecology Notes</h3><p>A growing collection of course notes, papers, questions and ideas from my studies of marine systems.</p></div><span class="project-status">Growing</span></article>
+        <article class="project reveal"><p class="project-number">03</p><div class="project-copy"><p class="project-type">Methods</p><h3>R & Data Analysis</h3><p>Small exercises in data cleaning, statistical thinking and clear visualisation for ecological research.</p></div><span class="project-status">Learning</span></article>
       </div>
-
     </section>
 
-
-    <!-- Contact -->
     <section id="contact" class="section contact">
-
-      <p class="section-number">04</p>
-
-      <h2>Let's connect.</h2>
-
-      <p>
-        Feel free to reach out about research,
-        marine ecology, or interesting ideas.
-      </p>
-
-      <a href="mailto:your@email.com" class="contact-link">
-        your@email.com
-      </a>
-
+      <div class="contact-copy reveal">
+        <p class="section-number">04 / Contact</p>
+        <h2>Let’s start a<br>conversation<span>.</span></h2>
+        <p>Interested in marine ecology, research or exchanging ideas? I’d be happy to hear from you.</p>
+      </div>
+      <div class="contact-links reveal">
+        <!-- Replace these placeholder links with your real contact details. -->
+        <a href="mailto:your@email.com"><span>Email</span><span>↗</span></a>
+        <a href="#" aria-label="GitHub profile — link coming soon"><span>GitHub</span><span>↗</span></a>
+        <a href="#" aria-label="LinkedIn profile — link coming soon"><span>LinkedIn</span><span>↗</span></a>
+      </div>
     </section>
-
   </main>
 
-
-  <footer>
-    <p>
-      © 2026 Xinyi Xu
-    </p>
-
-    <p class="footer-message">
-      somewhere between the ocean and curiosity.
-    </p>
-  </footer>
-
-
+  <footer><p>© 2026 Xinyi Xu</p><p>Somewhere between the ocean and curiosity.</p></footer>
   <script src="script.js"></script>
-
 </body>
 </html>
