@@ -57,6 +57,7 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .education-note span { align-self: start; padding: 5px 10px; border-radius: 999px; background: rgba(217, 155, 53, 0.16); color: #815714; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
 .education-note p { margin: 0; font-size: 0.95rem; line-height: 1.5; }
 .education-note strong { color: var(--ink); font-weight: 750; }
+.education-note small { display: block; margin-top: 8px; color: var(--muted-ink); font-size: 0.82rem; line-height: 1.55; }
 
 .project-number { color: #9a681c; font-size: 0.84rem; font-weight: 750; }
 
