@@ -28,6 +28,16 @@ navigation.querySelectorAll("a").forEach((link) => {
 const revealItems = document.querySelectorAll(".reveal");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const workEntries = document.querySelectorAll(".work-entry");
+workEntries.forEach((entry) => { entry.tabIndex = 0; });
+document.addEventListener("pointerup", (event) => {
+  if (event.pointerType === "mouse") return;
+  const selected = event.target.closest(".work-entry");
+  workEntries.forEach((entry) => {
+    entry.classList.toggle("is-enlarged", entry === selected && !entry.classList.contains("is-enlarged"));
+  });
+});
+
 if (prefersReducedMotion || !("IntersectionObserver" in window)) {
   revealItems.forEach((item) => item.classList.add("visible"));
 } else {

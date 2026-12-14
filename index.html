@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Xinyi Xu — marine ecology, conservation and ecological data.">
-  <title>Xinyi Xu | Marine Ecology</title>
+  <meta name="description" content="Xu Xinyi — marine ecology, conservation and ecological data.">
+  <title>Xu Xinyi | Marine Ecology</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="ocean-home">
   <header class="navbar">
-    <a href="#home" class="logo" aria-label="Back to home">Xinyi<span>.</span></a>
+    <a href="#home" class="logo">
+      <img class="logo-fish" src="assets/fish-logo.png" alt="" width="740" height="280">
+      <span><span lang="zh-CN">许馨懿</span><small lang="en">Xu Xinyi</small></span>
+    </a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span class="sr-only">Open menu</span>
     </button>
     <nav id="main-nav" aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -22,147 +27,166 @@
     <section id="home" class="hero">
       <div class="hero-content reveal">
         <p class="eyebrow">Hello, I am</p>
-        <h1>Xinyi Xu<span>.</span></h1>
-        <p class="hero-line">Curious about life below the surface.</p>
-        <p class="intro">Marine ecology <span>·</span> Conservation <span>·</span> Data</p>
+        <h1><span class="name-zh" lang="zh-CN">许馨懿</span><span class="name-en" lang="en">Xu Xinyi</span></h1>
+        <p class="hero-line"><span lang="zh-CN">保持热爱，持续探索</span><small lang="en">Stay passionate, keep exploring.</small></p>
         <div class="hero-buttons">
-          <a href="#about" class="button primary-button">About me</a>
-          <a href="#projects" class="button secondary-button">Explore my work</a>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span>Scroll</span><span class="scroll-line"></span></a>
-    </section>
-
-    <section id="about" class="section">
-      <div class="section-heading reveal">
-        <p class="section-number">01 / About</p>
-        <h2>Learning from<br>the living ocean.</h2>
-      </div>
-      <div class="about-content">
-        <figure class="about-image reveal">
-          <img src="assets/ocean-seagrass.png" alt="Sunlight filtering through pale blue water above a seagrass meadow">
-          <figcaption>Looking closer at life below the surface.</figcaption>
-        </figure>
-        <div class="about-copy reveal">
-          <p class="lead">I’m Xinyi, currently studying marine ecology with a growing interest in biodiversity, conservation and ecological data.</p>
-          <p>I enjoy asking how marine communities are structured, what helps them persist, and how thoughtful analysis can turn observations into useful evidence. I’m building my skills in R, statistics and data visualisation while exploring questions for future research and dissertation work.</p>
-          <div class="education-note">
-            <span>Now</span>
-            <p>
-              MSc Integrative Marine Ecology & Conservation<br>
-              <strong>The University of Hong Kong</strong>
-              <small>Ocean Biodiversity · Conservation Genomics · Blue Carbon Ecosystems</small>
-            </p>
-          </div>
+          <a href="#about" class="button primary-button">About Me</a>
+          <a href="#projects" class="button secondary-button"><span lang="zh-CN">查看项目</span><small>Explore my work</small></a>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="section-number">02 / Projects</p>
-        <h2>Selected<br>research.</h2>
-      </div>
-      <div class="project-list">
-        <article class="project reveal">
-          <p class="project-number">01</p>
-          <div class="project-copy">
-            <p class="project-type">HKU academic project · Marine biodiversity</p>
-            <h3>Marine Biodiversity Analysis with ARMS</h3>
-            <p>Analysed taxonomic and abundance data from five Autonomous Reef Monitoring Structures using R, tidyverse and ggplot2. Cleaned biodiversity records, compared species abundance patterns and created clear visual summaries of marine community data.</p>
+    <section id="about" class="section" lang="zh-CN" aria-labelledby="about-title">
+      <div class="about-pages">
+        <h2 id="about-title" lang="en">About Me</h2>
+        <article id="about-personal" class="about-page">
+          <h3>Hi，我是许馨懿</h3>
+          <p>E(i)NFJ(p)，但流畅切换人格中🤓 体验派，充满好奇、探索世界中🤩 喜欢徒步、摄影，在大自然充能🍃。</p>
+          <div class="interest-stories">
+            <section class="interest-story">
+              <div class="interest-copy">
+                <h3 lang="en">#Hiking</h3>
+                <p>我与自然的缘分也许是从小时候守在电视机前看动物世界开始的，长大之后，我更喜欢走进自然，开始接触徒步这项运动，大自然总是我生活里的休息地。</p>
+              </div>
+              <img class="interest-photo" src="assets/about-photography-v2.jpg" alt="许馨懿站在雪山前的草地上" loading="lazy">
+            </section>
+            <section class="interest-story photograph-story">
+              <div class="interest-copy photograph-copy">
+                <div>
+                <h3 lang="en">#Photograph</h3>
+                <p>在生活中，我很乐于用各种各样的形式记录周围的一切，所以摄影、后期、剪辑、海报、编稿…虽不专业但也都能做出点东西来。</p>
+                </div>
+                <div class="recent-interests">
+                  <h3 lang="en">#To be Continue</h3>
+                  <p><strong>近期正在积极尝试的东西们：</strong>Vibe Coding、冲浪</p>
+                </div>
+              </div>
+              <div class="interest-gallery">
+                <img class="interest-photo" src="assets/about-hiking.jpg" alt="雪山前的草坡与长角山羊" loading="lazy">
+                <img class="interest-photo" src="assets/about-cats.jpg" alt="两只猫依偎在一起" loading="lazy">
+                <img class="interest-photo" src="assets/about-mountain-reflection.jpg" alt="雪山和云倒映在湖面上" loading="lazy">
+              </div>
+            </section>
           </div>
-          <span class="project-status">2026</span>
-        </article>
-
-        <article class="project reveal">
-          <p class="project-number">02</p>
-          <div class="project-copy">
-            <p class="project-type">Undergraduate thesis · Atmospheric chemistry</p>
-            <h3>Tracing Winter Organic Aerosol Sources in Lhasa</h3>
-            <p>Analysed UHPLC–Orbitrap HRMS mass-spectral data to investigate oxygenated organic aerosols in winter PM<sub>2.5</sub>. Assigned molecular formulae, calculated aromaticity, volatility and oxidation metrics, and used hierarchical cluster analysis to identify coal combustion and road traffic as major source profiles.</p>
-          </div>
-          <span class="project-status">2025 — 2026</span>
-        </article>
-
-        <article class="project reveal">
-          <p class="project-number">03</p>
-          <div class="project-copy">
-            <p class="project-type">Research project · Water treatment</p>
-            <h3>Microbial Coupling for Nitrogen and Phosphorus Removal</h3>
-            <p>Investigated a granular-sludge system combining autotrophic and heterotrophic microbial communities. Contributed to sampling and water-quality analysis for ammonia, nitrate, nitrite, phosphate and COD, and co-authored a review of Anammox-based treatment technologies.</p>
-          </div>
-          <span class="project-status">2024 — 2025</span>
-        </article>
-
-        <article class="project reveal">
-          <p class="project-number">04</p>
-          <div class="project-copy">
-            <p class="project-type">Research assistantship · R modelling</p>
-            <h3>Climate–Economy Modelling with RICE</h3>
-            <p>Used R to reproduce and explore integrated climate–economy modelling workflows, focusing on climate mitigation strategies and the potential health co-benefits of climate action.</p>
-          </div>
-          <span class="project-status">2024</span>
         </article>
       </div>
     </section>
 
-    <section id="background" class="section background">
-      <div class="section-heading reveal">
-        <p class="section-number">03 / Background</p>
-        <h2>From environmental<br>science to the sea.</h2>
-      </div>
-
-      <div class="background-grid">
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <p class="timeline-date">2026 — Present</p>
-            <h3>MSc Integrative Marine Ecology and Conservation</h3>
-            <p>The University of Hong Kong</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-date">2022 — 2026</p>
-            <h3>BSc Environmental Science</h3>
-            <p>Beijing University of Technology · GPA 3.62 / 4.00</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-date">Research experience</p>
-            <h3>Environmental data, climate models and monitoring</h3>
-            <p>Research assistant experience with R-based model replication, food-waste composting research, environmental monitoring and scientific writing.</p>
-          </article>
+    <section id="background" class="section" lang="zh-CN" aria-labelledby="background-title">
+      <div class="background-inner">
+        <div class="background-heading">
+          <p class="background-label">学习背景 <small lang="en">Background</small></p>
+          <h2 id="background-title" lang="en">From environmental science to the sea</h2>
         </div>
-
-        <aside class="profile-notes reveal">
-          <div>
-            <p class="note-label">Selected publication</p>
-            <p>Co-author of a 2025 review on novel Anammox processes for simultaneous nitrogen and phosphorus removal.</p>
+        <div class="background-grid">
+          <div class="education-timeline">
+            <article>
+              <p class="background-label">2022 . 9 -2026 . 6</p>
+              <h3>环境科学学士 <small lang="en">BSc in Environmental Science</small></h3>
+              <p>北京工业大学 <small lang="en"><strong>Beijing University of Technology</strong></small></p>
+              <p>GPA 3.62 / 4.00<br>
+                代表性课程：环境生态学、环境科学、生命周期评价与环境保护、大气污染气象学和环境微生物学。</p>
+            </article>
+            <article>
+              <p class="background-label">2026 . 9 至今</p>
+              <h3>综合海洋生态与保护理学硕士 <small lang="en">MSc in Integrative Marine Ecology and Conservation</small></h3>
+              <p>香港大学 <small lang="en"><strong>The University of Hong Kong</strong></small></p>
+              <p>代表性课程：海洋生物多样性、可持续发展与工程、蓝碳生态系统。</p>
+            </article>
           </div>
-          <div>
-            <p class="note-label">Methods</p>
-            <p>R · tidyverse · ggplot2 · C · Data visualisation · HCA · Environmental monitoring</p>
-          </div>
-          <div>
-            <p class="note-label">Creative practice</p>
-            <p>Photography · Photo and video editing · Visual storytelling · Basic poster design</p>
-          </div>
-          <div>
-            <p class="note-label">Recognition</p>
-            <p>Challenge Cup Grand Prize · Academic Excellence Award · National Computing Competition Third Prize</p>
-          </div>
-        </aside>
+          <aside class="background-notes">
+            <h3>荣誉与奖项 <small lang="en">Honours &amp; Awards</small></h3>
+            <ul class="awards-list">
+              <li><time datetime="2025">2025</time><span>“挑战杯”首都大学生课外学术科技作品竞赛特等奖</span></li>
+              <li><time datetime="2025">2025</time><span>北京工业大学学业优秀奖</span></li>
+              <li><time datetime="2025">2025</time><span>北京工业大学优秀学生计划</span></li>
+              <li><time datetime="2024">2024</time><span>中国大学生计算机设计大赛全国三等奖</span></li>
+            </ul>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <div class="contact-copy reveal">
-        <p class="section-number">04 / Contact</p>
-        <h2>Let’s start a<br>conversation<span>.</span></h2>
-        <p>Interested in marine ecology, research or exchanging ideas? I’d be happy to hear from you.</p>
+    <section id="projects" class="section work" lang="zh-CN" aria-labelledby="work-title">
+      <div class="work-inner">
+        <h2 id="work-title" lang="en">My Work</h2>
+        <section id="research" class="work-group" aria-labelledby="research-title">
+          <h3 id="research-title" lang="en">Research</h3>
+          <div class="work-entries">
+            <article class="work-entry">
+              <span class="work-number" aria-hidden="true">01</span>
+              <div class="work-entry-copy">
+                <h4>污水处理</h4>
+                <div class="work-detail">
+                  <h5>大学生创新创业训练计划项目 | 微空间自养—异养微生物群落耦合实现同步脱氮除磷的颗粒污泥系统研究</h5>
+                  <p>学习厌氧氨氧化(Anammox)的原理及其在废水处理中的应用，研究该工艺与其他除磷方法的耦合协作；项目期间进行水样监测实验，熟练掌握了水样中三氮、磷酸盐和COD的测定以及数据分析方法。</p>
+                </div>
+                <div class="work-detail">
+                  <h5>论文</h5>
+                  <p>参与发表文章 <cite lang="en">Du, R., Xu, X., Xu, X., et al. Advances in Novel Anammox Process for Simultaneous Nitrogen Removal and Phosphorus Removal From Wastewater [J/OL]. Journal of Beijing University of Technology, 1-18.</cite></p>
+                </div>
+              </div>
+            </article>
+            <article class="work-entry">
+              <span class="work-number" aria-hidden="true">02</span>
+              <div class="work-entry-copy">
+                <h4>固体废物处理</h4>
+                <div class="work-detail">
+                  <h5>科研助理｜中国环境科学研究院｜固体废物污染控制技术研究所</h5>
+                  <p>参与固废资源化处理工作，研究生物炭对厨余堆肥过程影响及机制；具备开展科研项目设计与执行的能力，在工作中熟练完成常态化监测。</p>
+                </div>
+              </div>
+            </article>
+            <article class="work-entry">
+              <span class="work-number" aria-hidden="true">03</span>
+              <div class="work-entry-copy">
+                <h4>大气污染与气候</h4>
+                <div class="work-detail">
+                  <h5>北京环境诱变剂学会｜科研助理</h5>
+                  <p>使用R研究并复现气候—经济综合评估模型(RICE)，并在模型中加入健康协同效益进行优化。</p>
+                </div>
+                <div class="work-detail">
+                  <h5>本科毕业论文｜拉萨冬季PM2.5中含氧有机气溶胶的污染特征与来源解析</h5>
+                  <p>基于UHPLC-Orbitrap HRMS高分辨质谱数据，开展PM2.5中含氧有机化合物的分子式解析、化学组分分类及理化特征分析，并结合层次聚类分析(HCA)探索污染物组成特征及潜在来源。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="nature-education" class="work-group" aria-labelledby="nature-education-title">
+          <h3 id="nature-education-title" lang="en">Nature Education</h3>
+          <div class="work-entries">
+            <article class="work-entry">
+              <span class="work-number" aria-hidden="true">04</span>
+              <div class="work-entry-copy">
+                <h4>海洋知识讲解</h4>
+                <div class="work-detail">
+                  <h5>实习生 | 香港大学太古海洋研究所 (SWIMS)｜太古海岸生态研习馆</h5>
+                  <p>向参观者科普香港本地海洋生物多样性、海岸生态系统及海洋保育知识，介绍生态研究方法及工具；协助开展公众教育活动</p>
+                </div>
+              </div>
+            </article>
+            <article class="work-entry">
+              <span class="work-number" aria-hidden="true">05</span>
+              <div class="work-entry-copy">
+                <h4>科普自然知识</h4>
+                <div class="work-detail">
+                  <h5>助教志愿者 | 大湾区NatureWalk自然工坊</h5>
+                  <p>协助开展自然教育课程，配合导师完成活动组织、现场引导及教学互动，帮助参与者认识自然生态与生物多样性</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
-      <div class="contact-links reveal">
-        <!-- Replace these placeholder links with your real contact details. -->
-        <a href="mailto:xu_xinyi6677@163.com"><span>Email</span><span>↗</span></a>
-        <a href="#" aria-label="GitHub profile — link coming soon"><span>GitHub</span><span>↗</span></a>
-        <a href="#" aria-label="LinkedIn profile — link coming soon"><span>LinkedIn</span><span>↗</span></a>
+    </section>
+
+    <section id="contact" class="section contact" lang="zh-CN" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title" lang="en">Thanks and Contact me！</h2>
+        <p class="contact-message">感谢观看，很高兴认识你！</p>
+        <p class="contact-translation" lang="en">Thank you for visiting my website. Feel free to get in touch. I’d be happy to meet you!</p>
+        <p class="contact-email"><small lang="en">Email</small>xu_xinyi6677@163.com</p>
       </div>
     </section>
   </main>
